@@ -1,0 +1,48 @@
+name: Mistake in the text / Greška u tekstu
+description: Something in the book is wrong, outdated, or doesn't work as described / Nešto u knjizi nije tačno, zastarjelo je ili ne radi kako je opisano
+labels: ["greška"]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English, Montenegrin, Bosnian, Serbian, or Croatian. / Možete pisati na crnogorskom, bosanskom, srpskom, hrvatskom ili engleskom.
+  - type: input
+    id: mjesto
+    attributes:
+      label: Chapter and section / Poglavlje i odjeljak
+      description: For example 7.3, or the page and PDF version (p. 112, v0.11) / Npr. 7.3, ili strana i verzija PDF-a (str. 112, v0.11)
+    validations:
+      required: true
+  - type: dropdown
+    id: izdanje
+    attributes:
+      label: Edition / Izdanje
+      options:
+        - English (Linux for Every Day)
+        - crnogorsko (Linux za svaki dan)
+        - bosansko (Linux za svaki dan)
+        - srpsko (Linux za svaki dan)
+    validations:
+      required: true
+  - type: dropdown
+    id: sistem
+    attributes:
+      label: Distribution / Distribucija
+      options:
+        - Linux Mint 27
+        - Ubuntu 26.04
+        - other (please specify below) / drugo (navedite ispod)
+        - not related to a distribution / nije vezano za distribuciju
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: What the book says, and what you see / Šta piše u knjizi, a šta vidite
+      description: A screenshot helps if you can attach one. / Ako možete, priložite sliku ekrana.
+    validations:
+      required: true
+  - type: textarea
+    id: prijedlog
+    attributes:
+      label: Suggested correction / Prijedlog ispravke
+      description: Optional. / Nije obavezno.

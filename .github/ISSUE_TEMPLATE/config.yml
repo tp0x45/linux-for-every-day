@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and ideas / Pitanja i ideje
+    url: https://github.com/tp0x45/linux-za-svaki-dan/discussions
+    about: Ask a question, suggest a topic, or offer to proofread or translate. / Postavite pitanje, predložite temu ili ponudite lekturu ili prevod.

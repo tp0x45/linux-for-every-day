@@ -1,0 +1,37 @@
+name: Proofreading / Lektura
+description: A clumsy sentence, a wrong word, or a term said differently where you live / Nespretna rečenica, pogrešna riječ ili izraz koji se kod vas kaže drugačije
+labels: ["lektura"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you! One report can hold several sentences from the same chapter. / Hvala! U jednoj prijavi može biti više rečenica iz istog poglavlja.
+  - type: dropdown
+    id: izdanje
+    attributes:
+      label: Edition / Izdanje
+      options:
+        - English (Linux for Every Day)
+        - crnogorsko (Linux za svaki dan)
+        - bosansko (Linux za svaki dan)
+        - srpsko (Linux za svaki dan)
+    validations:
+      required: true
+  - type: input
+    id: mjesto
+    attributes:
+      label: Chapter and section / Poglavlje i odjeljak
+      description: For example 7.3 / Npr. 7.3
+    validations:
+      required: true
+  - type: textarea
+    id: sada
+    attributes:
+      label: The sentence as it is in the book / Rečenica kako stoji u knjizi
+    validations:
+      required: true
+  - type: textarea
+    id: prijedlog
+    attributes:
+      label: How you would say it / Kako biste je vi rekli
+    validations:
+      required: true

@@ -1,0 +1,11 @@
+name: Suggestion / Prijedlog
+description: A missing topic, an unclear explanation, or an idea for the next version / Tema koja nedostaje, nejasno objašnjenje ili ideja za sljedeće izdanje
+labels: ["prijedlog"]
+body:
+  - type: textarea
+    id: opis
+    attributes:
+      label: Suggestion / Prijedlog
+      description: What would you add or change, and in which chapter? / Šta biste dodali ili promijenili, i u kom poglavlju?
+    validations:
+      required: true
