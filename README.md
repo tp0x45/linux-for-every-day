@@ -15,12 +15,12 @@ A free, practical book for people who use a computer every day, for work, school
 
 | Edition | PDF | EPUB |
 |---|---|---|
-| English, *Linux for Every Day* | [PDF](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-for-every-day.pdf) | [EPUB](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-for-every-day.epub) |
-| Montenegrin, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-me.pdf) | [EPUB](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-me.epub) |
-| Bosnian, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-bs.pdf) | [EPUB](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-bs.epub) |
-| Serbian, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-sr.pdf) | [EPUB](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-sr.epub) |
+| English, *Linux for Every Day* | [PDF](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-for-every-day.pdf) | [EPUB](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-for-every-day.epub) |
+| Montenegrin, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-me.pdf) | [EPUB](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-me.epub) |
+| Bosnian, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-bs.pdf) | [EPUB](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-bs.epub) |
+| Serbian, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-sr.pdf) | [EPUB](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-sr.epub) |
 
-These links always point to the latest version, now **0.19** (a working draft). Earlier versions are on the [Releases](../../releases) page, and what changed in each one is in [CHANGELOG.md](CHANGELOG.md). Version 1.0 will follow once the whole text has been checked on the final Linux Mint 27, released in December 2026.
+These links always point to the latest version, now **0.19.1** (a working draft). Earlier versions are on the [Releases](../../releases) page, and what changed in each one is in [CHANGELOG.md](CHANGELOG.md). Version 1.0 will follow once the whole text has been checked on the final Linux Mint 27, released in December 2026.
 
 ## Mistakes, suggestions, and proofreading
 
@@ -38,10 +38,10 @@ The example notebook from section 30.2 (Jupyter) is in [`primjeri/jupyter/`](pri
 
 | Edition | Status |
 |---|---|
-| Montenegrin, *Linux za svaki dan* (the author's text) | working draft 0.19 |
-| English, *Linux for Every Day* | working draft 0.19, translated from the Montenegrin edition |
-| Bosnian, *Linux za svaki dan* | working draft 0.19, adapted from the Montenegrin edition |
-| Serbian, *Linux za svaki dan* (ekavian) | working draft 0.19, adapted from the Montenegrin edition |
+| Montenegrin, *Linux za svaki dan* (the author's text) | working draft 0.19.1 |
+| English, *Linux for Every Day* | working draft 0.19.1, translated from the Montenegrin edition |
+| Bosnian, *Linux za svaki dan* | working draft 0.19.1, adapted from the Montenegrin edition |
+| Serbian, *Linux za svaki dan* (ekavian) | working draft 0.19.1, adapted from the Montenegrin edition |
 | Croatian | planned, later |
 
 ## License

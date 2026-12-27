@@ -2,6 +2,10 @@
 
 Changes by version, for all editions (Montenegrin, Bosnian, Serbian and English).
 
+## 0.19.1, all editions (December 2026)
+
+- The public repository has an English name: **github.com/tp0x45/linux-for-every-day**, and the site is at **tp0x45.github.io/linux-for-every-day**. The Introduction, Appendix E, the copyright page, the EPUB metadata, the site and the issue templates use the new address. Old github.com links redirect to the new name; the old site address does not.
+
 ## 0.19, all editions (December 2026)
 
 - License: the book (text, images, and diagrams) is now under **CC BY‑NC‑SA 4.0** (Attribution-NonCommercial-ShareAlike) instead of CC BY‑SA 4.0. Teaching at schools and universities, libraries, and self-study count as non-commercial; commercial use, such as printing copies for sale or a paid course, needs the author's permission. The Introduction, the copyright page, the EPUB metadata, the README, the site and the contributing guide say so; contributors agree that the author may later publish their corrections under a more open CC license. Scripts stay under MIT.

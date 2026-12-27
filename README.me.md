@@ -15,12 +15,12 @@ Besplatna, praktična knjiga za ljude koji računar koriste svaki dan, za posao,
 
 | Izdanje | PDF | EPUB |
 |---|---|---|
-| crnogorsko, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-me.pdf) | [EPUB](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-me.epub) |
-| bosansko, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-bs.pdf) | [EPUB](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-bs.epub) |
-| srpsko, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-sr.pdf) | [EPUB](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-za-svaki-dan-sr.epub) |
-| englesko, *Linux for Every Day* | [PDF](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-for-every-day.pdf) | [EPUB](https://github.com/tp0x45/linux-za-svaki-dan/releases/latest/download/linux-for-every-day.epub) |
+| crnogorsko, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-me.pdf) | [EPUB](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-me.epub) |
+| bosansko, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-bs.pdf) | [EPUB](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-bs.epub) |
+| srpsko, *Linux za svaki dan* | [PDF](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-sr.pdf) | [EPUB](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-za-svaki-dan-sr.epub) |
+| englesko, *Linux for Every Day* | [PDF](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-for-every-day.pdf) | [EPUB](https://github.com/tp0x45/linux-for-every-day/releases/latest/download/linux-for-every-day.epub) |
 
-Linkovi uvijek vode na najnoviju verziju, sada **0.19** (radna verzija). Ranije verzije su na stranici [Releases](../../releases), a šta se mijenjalo piše u [CHANGELOG.md](CHANGELOG.md) (na engleskom). Verzija 1.0 izlazi kada cio tekst bude provjeren na konačnom Linux Mintu 27, koji je izašao u decembru 2026.
+Linkovi uvijek vode na najnoviju verziju, sada **0.19.1** (radna verzija). Ranije verzije su na stranici [Releases](../../releases), a šta se mijenjalo piše u [CHANGELOG.md](CHANGELOG.md) (na engleskom). Verzija 1.0 izlazi kada cio tekst bude provjeren na konačnom Linux Mintu 27, koji je izašao u decembru 2026.
 
 ## Greške, prijedlozi i lektura
 
@@ -38,10 +38,10 @@ Primjer sveske iz odjeljka 30.2 (Jupyter) je u folderu [`primjeri/jupyter/`](pri
 
 | Izdanje | Stanje |
 |---|---|
-| crnogorsko, *Linux za svaki dan* (autorski tekst) | radna verzija 0.19 |
-| englesko, *Linux for Every Day* | radna verzija 0.19, prevod crnogorskog izdanja |
-| bosansko, *Linux za svaki dan* | radna verzija 0.19, prilagođeno iz crnogorskog izdanja |
-| srpsko, *Linux za svaki dan* (ekavica) | radna verzija 0.19, prilagođeno iz crnogorskog izdanja |
+| crnogorsko, *Linux za svaki dan* (autorski tekst) | radna verzija 0.19.1 |
+| englesko, *Linux for Every Day* | radna verzija 0.19.1, prevod crnogorskog izdanja |
+| bosansko, *Linux za svaki dan* | radna verzija 0.19.1, prilagođeno iz crnogorskog izdanja |
+| srpsko, *Linux za svaki dan* (ekavica) | radna verzija 0.19.1, prilagođeno iz crnogorskog izdanja |
 | hrvatsko | planirano, kasnije |
 
 ## Licenca
