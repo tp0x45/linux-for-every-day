@@ -50,4 +50,6 @@ Knjiga (tekst, slike i dijagrami) objavljena je pod licencom [Creative Commons A
 
 Nazivi programa i operativnih sistema zaštitni su znakovi svojih vlasnika. Linux je registrovani zaštitni znak Linusa Torvaldsa. Pri pripremi knjige korišćeni su alati generativne vještačke inteligencije; autor je pregledao i uredio sav sadržaj i odgovoran je za njega (vidi Uvod).
 
+**Napomena o odgovornosti.** Knjiga se daje takva kakva jeste (*as is*). Komande, podešavanja i koraci instalacije mogu promijeniti sistem ili obrisati podatke: prvo napravite rezervnu kopiju i svaki korak provjerite za verziju svoje distribucije. Kao što piše u licenci (odjeljak 5), autor ne daje nikakve garancije i ne odgovara za štetu ili gubitak nastao korišćenjem materijala.
+
 © 2026 Tomo Popović
