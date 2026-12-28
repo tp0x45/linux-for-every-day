@@ -50,4 +50,6 @@ The book (text, images, and diagrams) is licensed under [Creative Commons Attrib
 
 Program and operating system names are trademarks of their owners. Linux is a registered trademark of Linus Torvalds. Generative AI tools were used in preparing this book; the author reviewed and edited all of the content and is responsible for it (see the Introduction).
 
+**Disclaimer.** The book is provided as is. Commands, settings and installation steps can change your system or delete data: back up your files first, and check each step against the version of your distribution. As the license states (Section 5), the author gives no warranties and is not liable for any damage or loss from using the material.
+
 © 2026 Tomo Popović
